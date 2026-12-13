@@ -53,4 +53,4 @@ public/      images and assets
 ## Contact
 
 Built by Muhammad Rayyan Masroor.
-Email: rayyanmasroor8@gmail.com, portfolio: https://rayyan-masroor-portfolio.vercel.app
+Email: rayyanmasroor8@gmail.com, portfolio: https://rayyanmasroor.com
